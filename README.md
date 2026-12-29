@@ -13,11 +13,11 @@
 <p align="center">
   <a href="https://hello-resona.vercel.app"><b>▶ Website</b></a> ·
   <a href="https://youtu.be/m4W5PU3zmM0"><b>Intro video</b></a> ·
-  <a href="https://github.com/yejiYeo/resona-showcase/blob/main/assets/guide-ko.mp4"><b>User guide video (Korean)</b></a>
+  <a href="https://yejiyeo.github.io/resona-showcase/assets/guide-ko.mp4"><b>User guide video (Korean)</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yejiYeo/resona-showcase/blob/main/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Watch the Resona user guide video" /></a>
+  <a href="https://yejiyeo.github.io/resona-showcase/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Watch the Resona user guide video" /></a>
 </p>
 
 ---
